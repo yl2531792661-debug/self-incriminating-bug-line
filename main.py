@@ -1,6 +1,7 @@
 """Self-incriminating bug-report subject line for a make.fun bounty.
 
 The reporter deleted production; the backups were the real bug.
+Revised after a local run: 97 chars, inside the 200 cap.
 """
 import os
 
